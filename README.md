@@ -97,6 +97,15 @@ We welcome contributions to enhance the functionality and features of this proje
 
 This project is licensed under the **MIT License**. For details, see the [LICENSE](LICENSE) file.
 
+## 👥 Team
+
+This was a team project by:
+
+- Youssef Elsafty ([@youssef-elsafty](https://github.com/youssef-elsafty))
+- Abdelrahman Sami ([@abdelrahman-abozarifa04](https://github.com/abdelrahman-abozarifa04))
+- Ahmed Elshafei
+- Abdelrahman Ahmed ([@Abdelrahman5ames](https://github.com/Abdelrahman5ames))
+
 ## Contact 📧
 
 For inquiries, feedback, or suggestions, contact **Abdelrahman Sami** at [as0144549@gmail.com](mailto:as0144549@gmail.com).
