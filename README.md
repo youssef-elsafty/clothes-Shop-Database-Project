@@ -6,78 +6,42 @@ Welcome to the **Clothes Shop Database Project**! This project is designed to pr
 
 ## Project Overview 🏬
 
-The Clothes Shop Database System is an **SQL-based** implementation aimed at supporting core functionalities necessary for managing the day-to-day operations of a clothes shop. The database helps track inventory levels, manage sales transactions, record customer information, and handle supplier interactions in an organized manner.
+A SQL Server database for a clothes shop with several stores. It covers products, stock per store, customers, staff and orders, with sample data and practice scripts for queries, transactions and permissions.
 
 ## Key Features 🎯
 
-### Inventory Management 📦
-
-- **Product Management:** Store product information such as product name, category, price, and stock level.
-- **Stock Tracking:** Keep track of changes in stock levels based on sales and new inventory shipments.
-- **Low Stock Alerts:** Automatically flag products that are running low on stock for reordering.
-
-### Sales Transactions 💰
-
-- **Sales Records:** Keep a detailed log of each sale, capturing product information, quantities sold, sale date, and total amount.
-- **Receipt Generation:** Generate automated receipts for each sale to provide proof of purchase.
-
-### Customer Management 👥
-
-- **Customer Details:** Maintain a record of customers, including their name, contact details, and transaction history.
-- **Loyalty Program:** Track loyalty points for customers, offering rewards and incentives based on their purchases.
-
-### Supplier Details 📞
-
-- **Supplier Records:** Manage information related to suppliers, including name, contact information, and products they supply.
-- **Order Tracking:** Record orders placed with suppliers, track their status, and confirm deliveries.
+- **Products:** brands, categories, model year and list price
+- **Stock:** quantity of every product in every store
+- **Orders:** order status and dates, with quantity, price and discount for each item
+- **People and places:** customers, stores and staff
+- **Data integrity:** primary and foreign keys between all tables
 
 ## Technologies Used 🛠️
 
-- **SQL:** The project leverages SQL to efficiently manage and retrieve data.
-- **Database Management System (DBMS):** The system works with SQL-compatible DBMS like MySQL, PostgreSQL, or any DBMS supporting SQL commands.
+- **SQL Server (T-SQL)**: schemas, keys and constraints
+- **SQL Server Management Studio** or any SQL Server client
 
 ## Getting Started 🚀
 
-### Prerequisites 📑
+```sh
+git clone https://github.com/youssef-elsafty/clothes-Shop-Database-Project.git
+cd clothes-Shop-Database-Project/project/SQL-Server
+```
 
-- A **SQL-compatible Database Management System** (DBMS) like **MySQL** or **PostgreSQL**.
-- Basic knowledge of **SQL** and **database management**.
+Create an empty database in SQL Server, then run the scripts in this order:
 
-### Installation ⚙️
-
-1. **Clone the repository:** 
-
-    ```sh
-    git clone https://github.com/abdelrahman-abozarifa04/clothes-shop-database.git
-    ```
-
-2. **Navigate to the project folder:**
-
-    ```sh
-    cd clothes-shop-database
-    ```
-
-3. **Import the SQL script:** 
-    - Open your preferred DBMS and create a new database.
-    - Run the `clothes_shop_database.sql` script to set up your schema and load initial data.
-
-### Usage 🖥️
-
-1. **Connect to the Database:**
-    - Use an SQL client to connect to the database you've set up.
-    
-2. **Execute Queries:**
-    - Perform **CRUD** operations (Create, Read, Update, Delete) on the various database tables.
+| Script | What it does |
+|---|---|
+| `clothesStore_Database.sql` | Creates the schemas and tables |
+| `clothesStore_Insert.sql` | Adds sample data |
+| `clothesstore_DQL.sql` | Example queries |
+| `clothesStore_TCL.sql` | Transaction examples |
+| `clothesStore_DCL.sql` | Logins and permissions (set your own passwords first) |
 
 ## Database Schema 📊
 
-The core schema contains several key tables:
-
-- **Products:** Stores product details, such as product ID, name, category, price, and stock quantity.
-- **Sales:** Logs each sale transaction with relevant details like product ID, quantity sold, sale date, and total amount.
-- **Customers:** Holds customer information, including their name, contact details, and loyalty points balance.
-- **Suppliers:** Manages supplier records, including name, contact info, and products supplied.
-- **Orders:** Tracks orders placed with suppliers, including order ID, delivery status, and order date.
+- **production**: `categories`, `brands`, `products`, `stocks`
+- **sales**: `customers`, `stores`, `staffs`, `orders`, `order_items`
 
 ## Additional Features ✨
 
@@ -86,8 +50,7 @@ The core schema contains several key tables:
 
 ## References 🌐
 
-- [MySQL Documentation](https://dev.mysql.com/doc/)
-- [PostgreSQL Documentation](https://www.postgresql.org/docs/)
+- [SQL Server documentation](https://learn.microsoft.com/sql/)
 
 ## Contributing 🤝
 
@@ -95,7 +58,7 @@ We welcome contributions to enhance the functionality and features of this proje
 
 ## License 📝
 
-This project is licensed under the **MIT License**. For details, see the [LICENSE](LICENSE) file.
+This project is licensed under the **MIT License**.
 
 ## 👥 Team
 
