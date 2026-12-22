@@ -1,6 +1,6 @@
-create login AbdelrahmanSami with password='1023##$102';
-create login AhmedRamadan with password='225252#w20';
-create login AbdelrahmanAhmed with password='3d22@nknc';
+create login AbdelrahmanSami with password='<CHANGE_ME>';
+create login AhmedRamadan with password='<CHANGE_ME>';
+create login AbdelrahmanAhmed with password='<CHANGE_ME>';
 
 
 create user AbdelrahmanAhmed for login AbdelrahmanAhmed;
